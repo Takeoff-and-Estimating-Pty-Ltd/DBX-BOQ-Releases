@@ -1,0 +1,8 @@
+version: 1.2.0
+files:
+  - url: DBx-BOQ-Setup-1.2.0.exe
+    sha512: lnb6ReNeWy6xBiaOEVHznKcRAuhXk+ybtKOQoZUwMuhJSnaSYQwmZEu3I8oBDqoubFSb6pQF+S+AHdwwJ5SabQ==
+    size: 117411785
+path: DBx-BOQ-Setup-1.2.0.exe
+sha512: lnb6ReNeWy6xBiaOEVHznKcRAuhXk+ybtKOQoZUwMuhJSnaSYQwmZEu3I8oBDqoubFSb6pQF+S+AHdwwJ5SabQ==
+releaseDate: '2025-12-24T10:48:50.996Z'
